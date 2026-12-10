@@ -3,11 +3,11 @@
 A multiclass NLP project that classifies financial news sentences as
 negative, neutral or positive, deployed as a Streamlit web app.
 
-**Live app:** [paste your .streamlit.app link]
+**Live app:** (https://financial-sentiment-nlp-fg67d4qy2axwvkk4jw7vmk.streamlit.app/)
 
 ## Dataset
 - Name: Sentiment Analysis for Financial News (Financial PhraseBank)
-- Source: [paste the Kaggle link from the dataset page]
+- Source: https://www.kaggle.com/datasets/ankurzing/sentiment-analysis-for-financial-news
 - Input column: `text`
 - Target column: `sentiment` (negative, neutral, positive)
 - Size: 4,764 samples after removing duplicates
