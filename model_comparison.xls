@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro)
+Linear SVM,0.753,0.726,0.695,0.709
+Logistic Regression,0.744,0.694,0.711,0.702
+Naive Bayes,0.697,0.752,0.501,0.524
